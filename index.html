@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таро | Путь к ясности</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* (Стили остались прежними и верными) */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; 
+            font-family: 'Inter', sans-serif;
+            color: #E0E0E0;
+            background-color: #050505; 
+        }
+
+        .video-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            overflow: hidden;
+        }
+
+        #bg-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+        }
+
+        .video-background::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(0,0,0,0) 0%, rgba(0,0,0,0.8) 100%); 
+            opacity: 0.8; 
+            z-index: -1;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .subtitle {
+            font-size: 0.8rem;
+            font-weight: 300;
+            color: #888888;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.7;
+            animation: fadeIn 2s ease-out;
+        }
+        
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 6rem;
+            font-weight: 700;
+            color: #F8F8F8;
+            margin: 10px 0 20px 0;
+            line-height: 1.1;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        p {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 300;
+            color: #CFCFCF;
+            max-width: 600px;
+            margin: 0 0 50px 0;
+            line-height: 1.5;
+            animation: fadeIn 2.5s ease-out;
+        }
+
+        .cta-button {
+            display: inline-block;
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: #E0E0E0;
+            padding: 16px 45px;
+            border-radius: 50px;
+            
+            border: 1px solid rgba(255, 255, 255, 0.3); 
+            background: rgba(255, 255, 255, 0.08); 
+            backdrop-filter: blur(10px); 
+            -webkit-backdrop-filter: blur(10px); 
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+            
+            transition: all 0.3s ease;
+            animation: fadeInUp 3s ease-out;
+        }
+
+        .cta-button:hover {
+            background: rgba(255, 255, 255, 0.15); 
+            border-color: rgba(255, 255, 255, 0.7);
+            transform: translateY(-2px); 
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 3.5rem; }
+            p { font-size: 1.1rem; margin-bottom: 30px; }
+            .cta-button { font-size: 1rem; padding: 14px 35px; }
+            .subtitle { font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="video-background">
+        <video autoplay muted loop playsinline preload="auto" id="bg-video"> 
+            <source src="bg-video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <main class="content">
+        <div class="subtitle">ОРАКУЛ | ЗЕРКАЛО СОБЫТИЙ</div>
+
+        <h1>Путь к ясности.</h1>
+        
+        <p>Глубокие и честные расклады Таро, без магии и эзотерики. Только факты, анализ и вектор развития.</p>
+        
+        <a href="https://t.me/YourUsername" class="cta-button" target="_blank" rel="noopener noreferrer">
+            ✉️ СВЯЗАТЬСЯ В TELEGRAM
+        </a>
+    </main>
+
+</body>
+</html>
